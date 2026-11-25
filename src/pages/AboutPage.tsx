@@ -7,17 +7,17 @@ const AboutPage = () => {
     <>
       <SEOHead
         title="About SnapIt Events | Event Production Company in Udupi, Karnataka"
-        description="Learn about SnapIt Events – a trusted event production company based in Udupi, Karnataka. We deliver premium weddings, corporate events, and celebrations across South India."
+        description="Learn about SnapIt Events, a trusted Udupi event production company creating weddings, corporate events and celebrations across South India."
         canonical="/about"
       />
 
       {/* Hero banner */}
-      <section className="pt-32 pb-16 bg-secondary/30 section-padding">
+      <section className="page-hero bg-secondary/30">
         <div className="container mx-auto text-center">
           <p className="text-primary font-medium tracking-[0.2em] uppercase text-sm mb-3">
             Know Us Better
           </p>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6">
             About <span className="text-gold-gradient">SnapIt Events</span>
           </h1>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">

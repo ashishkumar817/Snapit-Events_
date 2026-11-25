@@ -18,7 +18,9 @@ const AboutSection = () => {
           <img
             src={aboutImg}
             alt="SnapIt Events team planning a premium event in Udupi, Karnataka"
-            className="relative w-full h-[400px] object-cover rounded-sm"
+            width={800}
+            height={600}
+            className="relative w-full h-72 object-cover rounded-sm sm:h-96 md:h-[400px]"
             loading="lazy"
           />
         </div>

@@ -24,7 +24,7 @@ const FloatingButtons = () => {
       <button
         onClick={scrollToTop}
         aria-label="Scroll to top"
-        className={`w-10 h-10 rounded-full bg-card border border-border text-foreground shadow-lg flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all duration-300 ${
+        className={`h-11 w-11 rounded-full bg-card border border-border text-foreground shadow-lg flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all duration-300 ${
           showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
         }`}
       >
@@ -35,7 +35,7 @@ const FloatingButtons = () => {
       <a
         href="tel:+918453846060"
         aria-label="Call us"
-        className="w-10 h-10 rounded-full bg-primary text-primary-foreground shadow-lg flex items-center justify-center hover:opacity-90 transition-opacity"
+        className="h-11 w-11 rounded-full bg-primary text-primary-foreground shadow-lg flex items-center justify-center hover:opacity-90 transition-opacity"
       >
         <Phone size={18} />
       </a>
@@ -46,7 +46,7 @@ const FloatingButtons = () => {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="w-10 h-10 rounded-full bg-[#25D366] text-white shadow-lg flex items-center justify-center hover:scale-105 transition-transform"
+        className="h-11 w-11 rounded-full bg-[#25D366] text-white shadow-lg flex items-center justify-center hover:scale-105 transition-transform"
       >
         <WhatsAppIcon />
       </a>

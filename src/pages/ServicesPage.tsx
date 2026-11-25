@@ -1,8 +1,11 @@
-import SEOHead from "@/components/SEOHead";
+import SEOHead, { SITE_URL } from "@/components/SEOHead";
 import ServicesSection from "@/components/ServicesSection";
 import { Link } from "react-router-dom";
 
 const cityPages = [
+  { label: "Event Management Company in Udupi", path: "/event-management-udupi" },
+  { label: "Wedding Planner in Udupi", path: "/wedding-planner-udupi" },
+  { label: "Birthday Party Planner in Udupi", path: "/birthday-party-planner-udupi" },
   { label: "Event Production in Udupi", path: "/event-production-udupi" },
   { label: "Event Production Services in Mangalore", path: "/event-production-mangalore" },
   { label: "Event Production in Bangalore", path: "/event-production-bangalore" },
@@ -32,20 +35,49 @@ const cityPages = [
 ];
 
 const ServicesPage = () => {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${SITE_URL}/services#webpage`,
+        url: `${SITE_URL}/services`,
+        name: "Event Management, Wedding Planner & Stage Decoration Services | SnapIt Events",
+        description: "Explore wedding planning, corporate events, birthdays, concerts, stage décor, lighting and sound services across South India.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/services#service`,
+        name: "Event Production Services",
+        serviceType: "Event Planning and Production",
+        provider: { "@id": `${SITE_URL}/#business` },
+        areaServed: ["Udupi", "Mangalore", "Bangalore", "Kerala", "Goa"],
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services` },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
       <SEOHead
         title="Event Management, Wedding Planner & Stage Decoration Services | SnapIt Events"
-        description="Explore our premium event production services including wedding planning, corporate events, birthday parties, concerts, stage & lighting setup. Serving Udupi, Mangalore, Bangalore, Kerala & Goa."
+        description="Explore wedding planning, corporate events, birthdays, concerts, stage décor, lighting and sound services across South India."
         canonical="/services"
+        jsonLd={jsonLd}
       />
       
-      <section className="pt-32 pb-16 bg-secondary/30 section-padding">
+      <section className="page-hero bg-secondary/30">
         <div className="container mx-auto text-center">
           <p className="text-primary font-medium tracking-[0.2em] uppercase text-sm mb-3">
             What We Offer
           </p>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6">
             Our Premium Event <span className="text-gold-gradient">Services</span>
           </h1>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
@@ -97,12 +129,5 @@ location to find the perfect solution for your celebration.
     </>
   );
 };
-<div className="hidden">
-  <Link to="/event-management-udupi">Event Management Company in Udupi</Link>
-  <Link to="/wedding-planner-udupi">Wedding Planner in Udupi</Link>
-  <Link to="/stage-decoration-udupi">Stage Decoration in Udupi</Link>
-  <Link to="/haldi-decoration-udupi">Haldi Decoration in Udupi</Link>
-  <Link to="/mehendi-decoration-udupi">Mehendi Decoration in Udupi</Link>
-</div>
 
 export default ServicesPage;

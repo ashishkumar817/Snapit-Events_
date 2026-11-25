@@ -15,18 +15,18 @@ export const locationPages: LocationPageData[] = [
   slug: "event-management-udupi",
   city: "Udupi",
   state: "Karnataka",
-  metaTitle: "Event Management Company in Udupi | SnapIt Events",
-  metaDescription: "SnapIt Events is a professional event management company in Udupi offering wedding planning, birthday party planning, corporate events, stage design, lighting and sound services.",
-  h1: "Event Management Company in Udupi",
-  intro: "SnapIt Events is a trusted event management company in Udupi offering complete planning and production services for weddings, corporate events, birthday celebrations and cultural events. Our experienced team handles stage setup, lighting, sound systems, décor and full event coordination.",
+  metaTitle: "Event Planner & Management Company in Udupi | SnapIt Events",
+  metaDescription: "SnapIt Events is an event management company and event planner in Udupi for weddings, birthdays and corporate events, with décor, lighting and sound.",
+  h1: "Event Planner in Udupi",
+  intro: "Planning a wedding, birthday, company function or cultural celebration in Udupi? SnapIt Events coordinates event planning and production, including stage décor, lighting, sound and event-day coordination. Share your date, venue and guest count with us to discuss a plan for your event.",
   sections: [
     {
-      heading: "Complete Event Management Services in Udupi",
-      content: "We provide end-to-end event management services including venue planning, stage design, lighting systems, sound engineering, décor setup, photography, entertainment coordination and logistics management. Our goal is to deliver seamless events that exceed expectations."
+      heading: "Event Planning and Management in Udupi",
+      content: "As an event management company in Udupi, SnapIt Events helps plan the occasion around your venue, schedule, guest count and priorities. Production may include stage and backdrop design, décor, lighting, sound setup and coordination on the day. Share these details with your event planner to discuss a suitable plan."
     },
     {
-      heading: "Types of Events We Manage",
-      content: "SnapIt Events manages weddings, birthday parties, corporate events, college festivals, engagement ceremonies, product launches and cultural programs across Udupi and nearby areas including Manipal, Kundapura and Brahmavar."
+      heading: "Weddings, Birthdays and Corporate Events",
+      content: "Our Udupi event planning covers wedding ceremonies and receptions, engagement functions, birthday celebrations, corporate gatherings, product launches and cultural programs. We also serve nearby areas such as Manipal, Kundapura and Brahmavar. Tell us what you are planning and which services you need, and we can discuss the next steps."
     }
   ],
   cta: "Plan Your Event in Udupi"
@@ -36,7 +36,7 @@ export const locationPages: LocationPageData[] = [
   city: "Udupi",
   state: "Karnataka",
   metaTitle: "Wedding Planner in Udupi | SnapIt Events",
-  metaDescription: "Looking for a wedding planner in Udupi? SnapIt Events offers wedding stage decoration, mandap setup, lighting, sound systems and complete wedding event planning services.",
+  metaDescription: "Wedding planner in Udupi offering stage decoration, mandap setup, lighting, sound and complete wedding event planning.",
   h1: "Wedding Planner in Udupi",
   intro: "SnapIt Events provides professional wedding planning services in Udupi including stage decoration, mandap design, lighting setup, sound systems and complete wedding coordination.",
   sections: [
@@ -87,23 +87,23 @@ export const locationPages: LocationPageData[] = [
   city: "Udupi",
   state: "Karnataka",
   metaTitle: "Stage Decoration in Udupi | Wedding & Event Stage Design | SnapIt Events",
-  metaDescription: "Professional stage decoration services in Udupi for weddings, receptions, birthdays and corporate events. Custom stage design, lighting and floral decor by SnapIt Events.",
+  metaDescription: "Stage decoration in Udupi for weddings, receptions, birthdays and corporate events, with custom design, lighting and floral décor.",
   h1: "Stage Decoration Services in Udupi",
   intro: "SnapIt Events provides professional stage decoration services in Udupi for weddings, receptions, birthdays and corporate events. Our team designs elegant stages with floral décor, lighting effects, and custom backdrops to create unforgettable celebrations.",
   sections: [
 {
-heading: "Beautiful Haldi Ceremony Decorations in Udupi",
-content: "SnapIt Events designs vibrant haldi ceremony decorations in Udupi using traditional marigold flowers, yellow themed drapes and decorative seating arrangements. Our haldi décor concepts bring a festive and joyful atmosphere to the ceremony while maintaining cultural authenticity."
+heading: "Wedding and Reception Stage Decoration in Udupi",
+content: "We design stage settings for wedding ceremonies, receptions and engagements around the venue, event format and couple’s preferred look. Backdrops, floral décor, fabric details and lighting can be planned as one composition so the stage works for the ceremony and photographs."
 },
 
 {
-heading: "Traditional Haldi Setup and Floral Decor",
-content: "Our haldi decoration services include floral backdrops, decorative umbrellas, seating arrangements, stage décor and photo booths. The bright yellow theme combined with marigold garlands creates a stunning visual setup perfect for photography and celebrations."
+heading: "Stage Setups for Birthdays and Corporate Events",
+content: "Stage decoration can also support birthday celebrations, award functions, product launches and other company events. We plan the backdrop, visual theme and lighting to suit the program and venue, with practical space for presentations, performances or photographs."
 },
 
 {
-heading: "Complete Haldi Event Setup",
-content: "From small family haldi ceremonies to large pre-wedding celebrations, our team manages the entire décor setup including stage decoration, lighting, props and event styling."
+heading: "From Design Planning to Event Setup",
+content: "Before setup, we discuss the event date, venue, stage dimensions, preferred décor and production needs. This gives the design and installation plan a clear starting point and helps coordinate stage decoration with lighting and the event schedule."
 }
 ],
   cta: "Book Stage Decoration in Udupi"
@@ -243,7 +243,7 @@ content: "Our sound and lighting services are ideal for weddings, stage shows, c
   city: "Karnataka Coast",
   state: "Karnataka",
   metaTitle: "Coastal Wedding Planners in Karnataka | SnapIt Events",
-  metaDescription: "Destination coastal wedding planners in Karnataka specialising in beach weddings across Udupi, Mangalore and coastal Karnataka.",
+  metaDescription: "Coastal wedding planners in Karnataka creating destination beach weddings across Udupi, Mangalore and the Karnataka coast.",
   h1: "Coastal Wedding Planners in Karnataka",
   intro: "SnapIt Events specialises in destination coastal weddings across Karnataka including Udupi and Mangalore, creating beautiful beachside wedding celebrations.",
   sections: [
@@ -271,7 +271,7 @@ content: "From venue selection to décor design and guest coordination, we manag
     city: "Udupi",
     state: "Karnataka",
     metaTitle: "Event Management & Event Production Services in Udupi | SnapIt Events",
-metaDescription: "SnapIt Events offers professional event management, wedding planning, stage production, lighting, and sound services in Udupi. Contact us for corporate events, birthdays and weddings.",
+metaDescription: "Event management, wedding planning, stage production, lighting and sound services in Udupi for corporate events, birthdays and weddings.",
     h1: "Professional Event Production Services in Udupi",
 intro: "SnapIt Events is a trusted event management and production company in Udupi delivering complete event solutions including weddings, corporate events, birthdays, stage design, lighting and sound systems.",    sections: [
       {
@@ -294,24 +294,24 @@ intro: "SnapIt Events is a trusted event management and production company in Ud
   slug: "event-management-mangalore",
   city: "Mangalore",
   state: "Karnataka",
-  metaTitle: "Event Management Company in Mangalore | SnapIt Events",
-  metaDescription: "SnapIt Events is a professional event management company in Mangalore offering wedding planning, birthday party planning, corporate events, stage decoration, lighting and sound setup.",
-  h1: "Event Management Company in Mangalore",
-  intro: "SnapIt Events is a trusted event management company in Mangalore providing professional planning and production services for weddings, corporate events, birthday parties and cultural celebrations.",
+  metaTitle: "Event Planner & Management Company in Mangalore | SnapIt Events",
+  metaDescription: "SnapIt Events is an event management company and event planner in Mangalore for weddings, birthdays and corporate events, with décor, lighting and sound.",
+  h1: "Event Planner in Mangalore",
+  intro: "Planning an event in Mangalore (Mangaluru)? SnapIt Events helps organise weddings, receptions, birthdays, corporate gatherings and cultural celebrations, with event planning and production support. Tell us your date, venue, guest count and requirements so we can discuss a setup that fits your program.",
   sections: [
 {
-heading: "Professional Event Management Company in Mangalore",
-content: "SnapIt Events offers professional event management services in Mangalore for weddings, corporate events and private celebrations."
+heading: "Event Planning and Management in Mangalore",
+content: "As an event management company serving Mangalore (Mangaluru), SnapIt Events plans around your occasion, venue, guest count and schedule. For weddings and receptions, that may include stage décor, lighting, sound and program coordination. Corporate events may need a stage, presentation setup and clear audio."
 },
 
 {
-heading: "Full-Service Event Planning",
-content: "Our services include venue planning, stage decoration, lighting setups, sound systems and event coordination."
+heading: "Wedding, Birthday and Corporate Event Production",
+content: "SnapIt Events supports wedding ceremonies and receptions, engagement functions, milestone birthdays, company events and cultural programs in Mangalore. Production services can include stage and backdrop design, decorative lighting, sound setup and coordination based on the venue and event schedule."
 },
 
 {
-heading: "Events We Organise in Mangalore",
-content: "We organise weddings, engagement ceremonies, birthday parties and corporate events across Mangalore and nearby areas."
+heading: "Discuss Your Event Requirements",
+content: "Every venue and program has different requirements. When you contact us, share the event date, location, approximate guest count and the services you are considering. We can then discuss the production scope and a suitable plan for your Mangalore event."
 }
 ],
   cta: "Plan Your Event in Mangalore"
@@ -423,22 +423,22 @@ content: "We deliver full sound and lighting production services for weddings, c
     slug: "event-production-bangalore",
     city: "Bangalore",
     state: "Karnataka",
-    metaTitle: "Event Production Services in Bangalore | SnapIt Events",
-    metaDescription: "Professional event production services in Bangalore including stage setup, lighting, weddings, and corporate events. Contact SnapIt Events today.",
-    h1: "World-Class Event Production Services in Bangalore",
-    intro: "Bangalore's dynamic corporate culture and vibrant social scene call for event production that matches the city's energy and sophistication. SnapIt Events provides premium event production in Bangalore — covering large-scale corporate conferences, tech summits, destination weddings, luxury receptions, and entertainment shows. Our Bangalore operations feature cutting-edge AV technology, creative stage concepts, precision lighting design, and crystal-clear sound engineering.",
+    metaTitle: "Event Production in Bangalore | SnapIt Events",
+    metaDescription: "Event production in Bangalore for corporate conferences, weddings and celebrations, with stage design, décor, lighting and sound by SnapIt Events.",
+    h1: "Event Production Services in Bangalore",
+    intro: "SnapIt Events provides event production in Bangalore for corporate conferences, weddings, receptions and private celebrations, with stage design, décor, lighting and sound. Share your date, venue and guest count to discuss your event's production needs.",
     sections: [
       {
-        heading: "Why Bangalore Trusts SnapIt Events",
-        content: "As India's Silicon Valley, Bangalore demands excellence in everything — including events. Our team understands the expectations of Bangalore's discerning clientele and consistently delivers productions that exceed those standards. We partner with top Bangalore venues and vendors, from five-star hotels and convention centres to boutique farmhouses and palace grounds, to deliver seamless, high-impact events. Our experience spans tech industry launches, startup celebrations, multinational corporate galas, luxury weddings, and high-energy entertainment shows. We bring the same level of innovation and professionalism that Bangalore is known for."
+        heading: "Corporate Event Production in Bangalore",
+        content: "Corporate conferences, product launches and company celebrations can require a stage, presentation setup, lighting and clear sound. We discuss the venue, program and audience size to determine the production requirements for each event."
       },
       {
-        heading: "Full-Service Event Production in Bangalore",
-        content: "Our Bangalore event services include end-to-end project management, creative concept and theme development, custom stage fabrication with premium materials, intelligent lighting design including moving heads and LED installations, professional audio engineering for venues of all sizes, immersive video production with LED walls and projection mapping, luxury floral design and décor, celebrity and artist management, catering coordination, guest management, and transportation logistics. We handle everything so you can focus on enjoying your event."
+        heading: "Stage, Lighting and Sound Services",
+        content: "Production support can include stage and backdrop design, decorative or stage lighting, sound setup and event coordination. The final setup depends on your venue, program and event requirements."
       },
       {
-        heading: "Events We Produce in Bangalore",
-        content: "From grand multi-day weddings at palace venues to intimate garden ceremonies, corporate annual days and award nights, product launch events, tech conferences, musical concerts, fashion shows, charity galas, and private parties — SnapIt Events has the expertise and resources to produce events of any scale and complexity in Bangalore. Our creative team brings fresh ideas and innovative concepts to every project, ensuring your event stands out and creates lasting memories. We also offer specialised services for destination weddings near Bangalore including Nandi Hills, Coorg, and Mysore."
+        heading: "Wedding and Corporate Event Production",
+        content: "SnapIt Events supports wedding ceremonies, receptions, conferences, product launches and private celebrations in Bangalore. Contact us with your date, location and production requirements to discuss availability and next steps."
       },
     ],
     cta: "Get a Free Quote for Your Bangalore Event",

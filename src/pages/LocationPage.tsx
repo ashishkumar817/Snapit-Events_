@@ -1,43 +1,55 @@
 import { useParams, Link } from "react-router-dom";
 import { MapPin, ArrowRight } from "lucide-react";
-import SEOHead from "@/components/SEOHead";
+import SEOHead, { SITE_URL } from "@/components/SEOHead";
 import { locationPages } from "@/data/locationPages";
+import NotFound from "@/pages/NotFound";
 
 const LocationPage = () => {
   const { slug } = useParams<{ slug: string }>();
   const data = locationPages.find((p) => p.slug === slug);
 
   if (!data) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <p className="text-muted-foreground">Page not found</p>
-      </div>
-    );
+    return <NotFound />;
   }
 
-  const otherCities = locationPages.filter((p) => p.slug !== slug);
+  const sameCityServices = locationPages
+    .filter((page) => page.slug !== slug && page.city === data.city)
+    .slice(0, 6);
+  const featuredAreaSlugs = [
+    "event-production-udupi",
+    "event-production-mangalore",
+    "event-production-bangalore",
+    "event-production-kerala",
+    "event-production-goa",
+  ];
+  const otherServiceAreas = locationPages.filter(
+    (page) => featuredAreaSlugs.includes(page.slug) && page.city !== data.city,
+  );
+  const relatedPages = sameCityServices.length > 0 ? sameCityServices : otherServiceAreas;
+  const titleLocation = data.city === "Karnataka Coast" ? "Karnataka" : data.city;
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "EventPlanningService",
-    serviceType: "Event Production Services",
-    provider: {
-      "@type": "LocalBusiness",
-      name: "SnapIt Events",
-      telephone: "+91-8453846060",
-      email: "snapiteventss@gmail.com",
-      address: {
-        "@type": "PostalAddress", 
-        addressLocality: "Udupi",
-        addressRegion: "Karnataka",
-        addressCountry: "IN",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/${data.slug}#service`,
+        serviceType: data.h1,
+        name: data.h1,
+        provider: {
+          "@id": `${SITE_URL}/#business`,
+        },
+        areaServed: { "@type": "Place", name: data.city },
+        description: data.metaDescription,
       },
-    },
-    areaServed: {
-      "@type": data.state === data.city ? "City" : "AdministrativeArea",
-      name: data.city,
-    },
-    description: data.metaDescription,
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: data.h1, item: `${SITE_URL}/${data.slug}` },
+        ],
+      },
+    ],
   };
 
   return (
@@ -50,15 +62,15 @@ const LocationPage = () => {
       />
 
       {/* Hero */}
-      <section className="pt-32 pb-16 bg-secondary/30 section-padding">
+      <section className="page-hero bg-secondary/30">
         <div className="container mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm mb-6">
             <MapPin size={14} />
             {data.city}, {data.state}
           </div>
           <h1 className="text-3xl md:text-5xl lg:text-6xl font-heading font-bold mb-6">
-            {data.h1.replace(data.city, "").trim()}{" "}
-            <span className="text-gold-gradient">{data.city}</span>
+            {data.h1.replace(titleLocation, "").trim()}{" "}
+            <span className="text-gold-gradient">{titleLocation}</span>
           </h1>
           <p className="text-muted-foreground max-w-3xl mx-auto text-lg leading-relaxed">
             {data.intro}
@@ -109,14 +121,18 @@ const LocationPage = () => {
         </div>
       </section>
 
-      {/* Internal links to other cities */}
-      <section className="section-padding">
+      {/* Relevant internal links */}
+      {relatedPages.length > 0 && <section className="section-padding">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-2xl md:text-3xl font-heading font-bold mb-6 text-center">
-            We Also Serve <span className="text-gold-gradient">Other Cities</span>
+            {sameCityServices.length > 0 ? (
+              <>More Event Services in <span className="text-gold-gradient">{data.city}</span></>
+            ) : (
+              <>Explore Our <span className="text-gold-gradient">Other Service Areas</span></>
+            )}
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
-            {otherCities.map((city) => (
+            {relatedPages.map((city) => (
               <Link
                 key={city.slug}
                 to={`/${city.slug}`}
@@ -139,7 +155,7 @@ const LocationPage = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section>}
     </>
   );
 };

@@ -22,7 +22,7 @@
     --secondary-foreground: 30 15% 25%;
 
     --muted: 40 15% 90%;
-    --muted-foreground: 30 10% 45%;
+    --muted-foreground: 30 10% 38%;
 
     --accent: 40 75% 48%;
     --accent-foreground: 0 0% 100%;
@@ -69,7 +69,7 @@
     --secondary-foreground: 40 15% 80%;
 
     --muted: 30 8% 14%;
-    --muted-foreground: 40 10% 55%;
+    --muted-foreground: 40 10% 68%;
 
     --accent: 43 72% 55%;
     --accent-foreground: 30 10% 5%;
@@ -105,10 +105,17 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-background text-foreground font-body antialiased;
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+
+  img {
+    max-width: 100%;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -136,6 +143,15 @@
 
   .section-padding {
     @apply py-20 md:py-28 px-4 md:px-8;
+  }
+
+  /* Page intros need less vertical breathing room before their first content section. */
+  .page-hero {
+    @apply px-4 pt-32 pb-10 md:px-8 md:pt-36 md:pb-14;
+  }
+
+  .page-hero + .section-padding {
+    @apply pt-12 md:pt-16;
   }
 
   .animate-fade-up {
@@ -171,6 +187,105 @@
   }
   100% {
     background-position: 200% center;
+  }
+}
+
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: hsl(30 10% 5%);
+  animation: siteLoaderFade 0.45s ease 0.55s forwards;
+}
+
+.site-loader__visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 11rem;
+  height: 11rem;
+}
+
+.site-loader__spinner {
+  position: absolute;
+  inset: 0;
+  border: 2px solid hsl(43 72% 55% / 0.2);
+  border-top-color: hsl(43 80% 70%);
+  border-right-color: transparent;
+  border-radius: 9999px;
+  animation: siteLoaderSpin 1.15s linear infinite;
+}
+
+.site-loader__spinner::after {
+  position: absolute;
+  top: -0.3rem;
+  left: 50%;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 9999px;
+  background: hsl(43 80% 70%);
+  box-shadow: 0 0 10px hsl(43 80% 70% / 0.7);
+  content: "";
+  transform: translateX(-50%);
+}
+
+.site-loader__logo-wrap {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 8.75rem;
+  height: 8.75rem;
+  border: 1px solid hsl(43 72% 55% / 0.45);
+  border-radius: 9999px;
+  overflow: hidden;
+  background: transparent;
+  box-shadow: none;
+}
+
+.site-loader__logo {
+  width: 8.25rem;
+  height: 8.25rem;
+  object-fit: contain;
+  border-radius: 9999px;
+}
+
+.site-loader__text {
+  position: relative;
+  z-index: 1;
+  margin-top: 2rem;
+  color: hsl(40 20% 90% / 0.72);
+  font-family: Poppins, sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.site-loader__text span {
+  margin: 0 0.35rem;
+  color: hsl(43 72% 55%);
+}
+
+@keyframes siteLoaderFade {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes siteLoaderSpin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader,
+  .site-loader__spinner {
+    animation: none;
   }
 }
 

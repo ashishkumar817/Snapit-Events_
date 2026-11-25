@@ -1,4 +1,4 @@
-import { Instagram, Facebook, Linkedin, Phone, Mail, MapPin } from "lucide-react";
+import { Instagram, Facebook, Phone, Mail, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import logo from "@/assets/logo.webp";
 
@@ -6,11 +6,11 @@ const Footer = () => {
   return (
     <footer className="bg-card border-t border-border">
       <div className="container mx-auto px-4 md:px-8 py-16">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand */}
           <div>
             <Link to="/" className="flex items-center gap-3 mb-4">
-              <img src={logo} alt="SnapIt Events Logo" className="h-10 w-10 object-contain" />
+              <img src={logo} alt="SnapIt Events Logo" width={40} height={40} className="h-10 w-10 object-contain" />
               <div className="flex flex-col">
                 <span className="text-xl font-heading font-bold leading-tight">
                   <span className="text-foreground">SnapIt</span>{" "}
@@ -28,7 +28,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h4 className="font-heading font-semibold text-lg mb-4">Our Services</h4>
+            <h2 className="font-heading font-semibold text-lg mb-4">Our Services</h2>
             <ul className="space-y-3">
               {["Wedding Planning", "Corporate Events", "Birthday Parties", "Engagement & Anniversaries", "Stage & Sound", "Photography"].map((service) => (
                 <li key={service}>
@@ -42,7 +42,7 @@ const Footer = () => {
 
           {/* Quick links */}
           <div>
-            <h4 className="font-heading font-semibold text-lg mb-4">Quick Links</h4>
+            <h2 className="font-heading font-semibold text-lg mb-4">Quick Links</h2>
             <ul className="space-y-3">
               {[
                 { label: "Home", href: "/" },
@@ -60,9 +60,26 @@ const Footer = () => {
             </ul>
           </div>
 
+          {/* Legal */}
+          <div>
+            <h2 className="font-heading font-semibold text-lg mb-4">Legal</h2>
+            <ul className="space-y-3">
+              <li>
+                <Link to="/terms-and-conditions" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  Terms &amp; Conditions
+                </Link>
+              </li>
+              <li>
+                <Link to="/privacy-policy" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+            </ul>
+          </div>
+
           {/* Contact & Social */}
           <div>
-            <h4 className="font-heading font-semibold text-lg mb-4">Contact Us</h4>
+            <h2 className="font-heading font-semibold text-lg mb-4">Contact Us</h2>
             <ul className="space-y-3 mb-6">
               <li>
                 <a href="tel:+918453846060" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
@@ -73,28 +90,27 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="mailto:snapiteventss@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                  <Mail size={14} /> snapiteventss@gmail.com
+                <a href="mailto:snapiteventss@gmail.com" className="flex min-w-0 items-start gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <Mail size={14} className="mt-0.5 shrink-0" /> <span className="break-all">snapiteventss@gmail.com</span>
                 </a>
               </li>
               <li>
-                <span className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <MapPin size={25} /> Church Complex, Shankarpura, Udupi, Karnataka 574115, India
+                <span className="flex items-start gap-2 text-sm text-muted-foreground">
+                  <MapPin size={25} className="mt-0.5 shrink-0" /> <span>Church Complex, Shankarpura, Udupi, Karnataka 574115, India</span>
                 </span>
               </li>
             </ul>
-            <h4 className="font-heading font-semibold text-lg mb-4">Follow Us</h4>
+            <h2 className="font-heading font-semibold text-lg mb-4">Follow Us</h2>
             <div className="flex gap-4">
               {[
                 { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/snapit_events?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" },
                 { icon: Facebook, label: "Facebook", href: "https://www.facebook.com/snapitevents.in" },
-                { icon: Linkedin, label: "LinkedIn", href: "#" },
               ].map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 rounded-sm bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                  className="h-11 w-11 rounded-sm bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-all duration-300"
                 >
                   <social.icon size={18} />
                 </a>
@@ -126,20 +142,22 @@ const Footer = () => {
             ))}
           </nav>
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-muted-foreground">
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-center sm:justify-start">
               <a href="tel:+918453846060" className="hover:text-primary transition-colors">+91 8453846060</a>
               <a href="tel:+918197956923" className="hover:text-primary transition-colors">+91 8197956923</a>
               <span>|</span>
-              <a href="mailto:snapiteventss@gmail.com" className="hover:text-primary transition-colors">snapiteventss@gmail.com</a>
+              <a href="mailto:snapiteventss@gmail.com" className="break-all hover:text-primary transition-colors">snapiteventss@gmail.com</a>
             </div>
             {/* WeddingWire Badge */}
 <div className="flex justify-center mb-6">
-  <a rel="nofollow" href="https://www.weddingwire.in" target="_blank">
+                  <a rel="nofollow noopener noreferrer" href="https://www.weddingwire.in" target="_blank">
     <img
       alt="WeddingWire"
       title="WeddingWire"
       src="https://www.weddingwire.in/images/sellos/partner--pp494717.png"
-      className="h-12 object-contain"
+      width={120}
+      height={48}
+      className="h-12 w-auto object-contain"
     />
   </a>
 </div>

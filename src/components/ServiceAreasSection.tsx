@@ -101,10 +101,10 @@ const ServiceAreasSection = () => {
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
+                  <h3 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     {area.heading.split(" in ")[0]} in{" "}
                     <span className="text-gold-gradient">{area.city}</span>
-                  </h2>
+                  </h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
                     {area.description}
                   </p>

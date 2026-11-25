@@ -1,20 +1,29 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 
 type Theme = "light" | "dark";
+const THEME_DEFAULT_VERSION = "light-default-v1";
 
 interface ThemeContextType {
   theme: Theme;
   toggleTheme: () => void;
 }
 
-const ThemeContext = createContext<ThemeContextType>({ theme: "dark", toggleTheme: () => {} });
+const ThemeContext = createContext<ThemeContextType>({ theme: "light", toggleTheme: () => {} });
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== "undefined") {
-      return (localStorage.getItem("theme") as Theme) || "dark";
+      const savedTheme = localStorage.getItem("theme") as Theme | null;
+      const hasLightDefault = localStorage.getItem("theme-default-version") === THEME_DEFAULT_VERSION;
+
+      if (!hasLightDefault) {
+        localStorage.setItem("theme-default-version", THEME_DEFAULT_VERSION);
+        return "light";
+      }
+
+      return savedTheme || "light";
     }
-    return "dark";
+    return "light";
   });
 
   useEffect(() => {

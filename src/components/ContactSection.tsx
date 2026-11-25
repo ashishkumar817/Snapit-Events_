@@ -135,8 +135,8 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground mb-1">Phone</p>
-                  <a href="tel:+918453846060" className="font-medium hover:text-primary transition-colors">+91 8453846060</a><a> </a>
-
+                  <a href="tel:+918453846060" className="font-medium hover:text-primary transition-colors">+91 8453846060</a>
+                  <br />
                   <a href="tel:+918197956923" className="font-medium hover:text-primary transition-colors">+91 8197956923</a>
                 </div>
               </div>
@@ -167,10 +167,10 @@ Find SnapIt Events in Udupi, Karnataka. Visit us for professional event producti
               <div className="w-full h-64 bg-card border border-border rounded-sm overflow-hidden">
   <iframe
     title="SnapIt Events Location"
-    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d970.8497349255742!2d74.768906!3d13.262992!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcb175a0dbe445%3A0xae80cbec9dd888d!2sMAX%20SOUND%20N%20LIGHTS!5e0!3m2!1sen!2sin!4v1772867571278!5m2!1sen!2sin"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3883.399123289858!2d74.76646727455076!3d13.262980508424146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8970ed7aa3826aab%3A0x829882a9be69d2af!2sSnapIt%20Events!5e0!3m2!1sen!2sin!4v1795603595346!5m2!1sen!2sin"
     className="w-full h-full border-0"
     loading="lazy"
-    referrerPolicy="no-referrer-when-downgrade"
+    referrerPolicy="strict-origin-when-cross-origin"
     allowFullScreen
   ></iframe>
 </div>

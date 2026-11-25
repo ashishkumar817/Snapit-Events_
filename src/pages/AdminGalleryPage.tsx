@@ -151,8 +151,9 @@ export default function AdminGalleryPage() {
       setUploadProgress(0);
       fetchImages();
 
-    } catch (error: any) {
-      toast.error(`Upload failed: ${error.message}`);
+    } catch (error: unknown) {
+      const message = error instanceof Error ? error.message : 'Unknown error';
+      toast.error(`Upload failed: ${message}`);
       console.error(error);
     } finally {
       setIsUploading(false);
@@ -179,8 +180,9 @@ export default function AdminGalleryPage() {
 
       toast.success('Image deleted successfully');
       fetchImages();
-    } catch (error: any) {
-      toast.error(`Delete failed: ${error.message}`);
+    } catch (error: unknown) {
+      const message = error instanceof Error ? error.message : 'Unknown error';
+      toast.error(`Delete failed: ${message}`);
     } finally {
       setImageToDelete(null);
     }

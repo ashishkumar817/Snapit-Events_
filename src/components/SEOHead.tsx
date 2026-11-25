@@ -8,10 +8,16 @@ interface SEOHeadProps {
   jsonLd?: object;
 }
 
+export const SITE_URL = "https://www.snapitevents.in";
+
 const SEOHead = ({ title, description, canonical, ogImage, jsonLd }: SEOHeadProps) => {
-  const baseUrl = "https://snapitevents.in";
-  const fullCanonical = canonical ? `${baseUrl}${canonical}` : baseUrl;
-  const image = ogImage || `${baseUrl}/og-image.jpg`;
+  const normalizedPath = canonical
+    ? canonical === "/"
+      ? "/"
+      : `/${canonical.replace(/^\/+|\/+$/g, "")}`
+    : "/";
+  const fullCanonical = `${SITE_URL}${normalizedPath}`;
+  const image = ogImage || `${SITE_URL}/logo.webp`;
 
   return (
     <Helmet>

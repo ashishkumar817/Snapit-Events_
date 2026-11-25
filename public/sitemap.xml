@@ -4,78 +4,105 @@
 <!-- Main Pages -->
 <url>
 <loc>https://www.snapitevents.in/</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>1.0</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/services</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/contact</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/about</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.8</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/gallery</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.8</priority>
+</url>
+
+<url>
+<loc>https://www.snapitevents.in/terms-and-conditions</loc>
+<lastmod>2026-11-25</lastmod>
+<priority>0.3</priority>
+</url>
+
+<url>
+<loc>https://www.snapitevents.in/privacy-policy</loc>
+<lastmod>2026-11-25</lastmod>
+<priority>0.3</priority>
 </url>
 
 <!-- Udupi (Highest SEO Priority) -->
 
 <url>
 <loc>https://www.snapitevents.in/event-production-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.95</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/event-management-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.95</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/wedding-planner-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.95</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/birthday-party-planner-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.95</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/stage-decoration-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/haldi-decoration-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/mehendi-decoration-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/reception-stage-decoration-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/corporate-event-planners-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/sound-lighting-events-udupi</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
@@ -83,26 +110,31 @@
 
 <url>
 <loc>https://www.snapitevents.in/event-production-mangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/event-management-mangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/wedding-planner-mangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/stage-decoration-mangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/sound-lighting-events-mangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
@@ -110,21 +142,25 @@
 
 <url>
 <loc>https://www.snapitevents.in/event-production-bangalore</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/event-production-kerala</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/event-production-goa</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
 <url>
 <loc>https://www.snapitevents.in/coastal-wedding-planners-karnataka</loc>
+<lastmod>2026-11-25</lastmod>
 <priority>0.9</priority>
 </url>
 
