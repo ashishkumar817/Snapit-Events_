@@ -1,1 +1,8 @@
-{}
+{
+  "rewrites": [
+    {
+      "source": "/admin/gallery",
+      "destination": "/index.html"
+    }
+  ]
+}
