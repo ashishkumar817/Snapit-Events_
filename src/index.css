@@ -114,6 +114,14 @@
     overflow-x: hidden;
   }
 
+  /* The production build contains plain SEO fallback markup inside #root.
+     Hide only that markup until React replaces it with the styled app. */
+  .js #root > header,
+  .js #root > main,
+  .js #root > footer {
+    display: none;
+  }
+
   img {
     max-width: 100%;
   }

@@ -27,8 +27,12 @@ const App = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
+    document.documentElement.classList.add("app-ready");
     const timer = window.setTimeout(() => setIsLoading(false), 900);
-    return () => window.clearTimeout(timer);
+    return () => {
+      window.clearTimeout(timer);
+      document.documentElement.classList.remove("app-ready");
+    };
   }, []);
 
   return (

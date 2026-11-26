@@ -36,9 +36,10 @@ const Navbar = () => {
       window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Transparent only on home at top
+  // Keep the light-theme navbar solid so its text stays readable over the hero.
+  // The dark theme keeps the transparent hero treatment with light text.
   const isTransparent =
-    isHome && !scrolled;
+    isHome && !scrolled && theme === "dark";
 
   const solidBgClass =
     theme === "light"

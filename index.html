@@ -109,6 +109,23 @@
   <meta property="og:description" content="SnapIt Events plans and produces weddings, birthdays and corporate events in Udupi, with stage décor, sound and lighting services across coastal Karnataka.">
   <meta name="twitter:description" content="SnapIt Events plans and produces weddings, birthdays and corporate events in Udupi, with stage décor, sound and lighting services across coastal Karnataka.">
   <meta name="twitter:image" content="https://www.snapitevents.in/logo.webp">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    /* Keep the SEO fallback from flashing before React mounts the app. */
+    .js {
+      background: hsl(30 10% 5%);
+    }
+
+    .js:not(.app-ready) body {
+      background: hsl(30 10% 5%);
+    }
+
+    .js #root > header,
+    .js #root > main,
+    .js #root > footer {
+      display: none;
+    }
+  </style>
 </head>
 
   <body>
