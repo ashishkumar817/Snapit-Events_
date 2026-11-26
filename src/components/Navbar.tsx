@@ -87,7 +87,7 @@ const Navbar = () => {
           : solidBgClass
       }`}
     >
-      <nav className="container mx-auto flex min-h-16 items-center justify-between gap-3 px-4 py-3 md:min-h-0 md:px-8 md:py-4">
+      <nav className="container mx-auto flex min-h-14 items-center justify-between gap-3 px-4 py-2.5 md:min-h-0 md:px-8 md:py-2.5">
 
         {/* ================= LOGO ================= */}
 
@@ -100,7 +100,7 @@ const Navbar = () => {
             alt="SnapIt Events Logo"
             width={56}
             height={56}
-            className="h-10 w-10 shrink-0 object-contain md:h-14 md:w-14"
+            className="h-9 w-9 shrink-0 object-contain md:h-12 md:w-12"
           />
 
           <div className="flex flex-col">
@@ -159,7 +159,7 @@ const Navbar = () => {
 
           <button
             onClick={toggleTheme}
-            className={`min-h-11 min-w-11 rounded-full flex items-center justify-center transition-colors duration-300 border ${iconColor}`}
+            className={`min-h-10 min-w-10 rounded-full flex items-center justify-center transition-colors duration-300 border ${iconColor}`}
             aria-label="Toggle theme"
           >
             {theme === "light" ? (
